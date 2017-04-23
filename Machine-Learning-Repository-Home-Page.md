@@ -1,4 +1,4 @@
-## Welcome to C++ Algorithm design and implementation repository
+## Welcome to Machine Learning algorithms implementation repository
 
 * [Linear Regression](https://github.com/akshaydhule/Machine-Learning/tree/master/machine-learning-ex1)
 
